@@ -1,0 +1,58 @@
+# Prodigy InfoTech - Task 02
+
+## Stopwatch Web Application
+
+### 📌 Project Description
+
+This project is a stopwatch web application created as part of my **Prodigy InfoTech Web Development Internship**.
+
+The main objective of this project is to develop an interactive stopwatch that allows users to measure and record time intervals. Users can start, pause, and reset the stopwatch, as well as track and display lap times.
+
+### 🚀 Features
+
+- Start the stopwatch.
+- Pause the stopwatch.
+- Reset the stopwatch.
+- Track and record lap times.
+- Display elapsed time accurately.
+- Interactive and user-friendly interface.
+- Responsive design for different screen sizes.
+
+### 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+
+### 📂 Project Structure
+
+```text
+Task-02/
+│
+├── index.html
+├── style.css
+└── script.js
+```
+
+### ▶️ How to Run
+
+1. Download or clone the project.
+2. Open the project folder in VS Code.
+3. Open `index.html` in your browser.
+4. Click the Start button to begin the stopwatch.
+5. Use the Pause, Reset, and Lap buttons to control the stopwatch.
+
+### 🎯 Learning Outcomes
+
+- Improved HTML, CSS, and JavaScript skills.
+- Learned how to implement JavaScript timing functions.
+- Practiced DOM manipulation and event handling.
+- Understood how to create interactive web applications.
+- Learned how to calculate and display elapsed time.
+- Improved responsive web design skills.
+
+### 👨‍💻 Internship
+
+**Organization:** Prodigy InfoTech
+
+**Task:** Task-02 – Stopwatch Web Application

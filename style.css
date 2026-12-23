@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #10002b, #240046, #3c096c);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    color: white;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px;
+    background: rgb(75, 3, 94);
+    padding: 35px 25px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+h1 {
+    font-size: 32px;
+    letter-spacing: 4px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #c9b6e4;
+    margin-bottom: 35px;
+}
+
+.stopwatch {
+    background: rgba(0, 0, 0, 0.25);
+    padding: 30px 15px;
+    border-radius: 15px;
+}
+
+#display {
+    font-size: clamp(32px, 9vw, 48px);
+    font-weight: bold;
+    color: #00e5ff;
+    margin-bottom: 30px;
+    font-variant-numeric: tabular-nums;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+button {
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    opacity: 0.85;
+}
+
+#startBtn {
+    background: #00c853;
+    color: white;
+}
+
+#pauseBtn {
+    background: #ff9800;
+    color: white;
+}
+
+#lapBtn {
+    background: #2196f3;
+    color: white;
+}
+
+#resetBtn {
+    background: #f44336;
+    color: white;
+}
+
+.lap-section {
+    margin-top: 30px;
+    text-align: left;
+}
+
+.lap-section h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+#laps {
+    list-style: none;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+#laps li {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px;
+    margin-bottom: 8px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 7px;
+}
+
+#laps .empty {
+    justify-content: center;
+    color: #c9b6e4;
+}
+
+@media (max-width: 400px) {
+    .container {
+        padding: 25px 15px;
+    }
+
+    button {
+        padding: 11px 16px;
+    }
+}
